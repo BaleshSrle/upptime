@@ -9,15 +9,13 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.99%",
+    "uptimeYear": "100.00%",
     "time": 137,
-    "timeDay": 183,
-    "timeWeek": 148,
-    "timeMonth": 160,
+    "timeDay": 141,
+    "timeWeek": 143,
+    "timeMonth": 162,
     "timeYear": 138,
-    "dailyMinutesDown": {
-      "2025-12-26": 38
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Portfolio",
@@ -29,15 +27,13 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.99%",
-    "time": 84,
-    "timeDay": 122,
-    "timeWeek": 117,
-    "timeMonth": 125,
+    "uptimeYear": "100.00%",
+    "time": 85,
+    "timeDay": 196,
+    "timeWeek": 125,
+    "timeMonth": 128,
     "timeYear": 92,
-    "dailyMinutesDown": {
-      "2025-12-26": 38
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "SFDobojWebAppCollection",
@@ -51,9 +47,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 95,
-    "timeDay": 120,
-    "timeWeek": 155,
-    "timeMonth": 138,
+    "timeDay": 137,
+    "timeWeek": 154,
+    "timeMonth": 139,
     "timeYear": 104,
     "dailyMinutesDown": {}
   },
@@ -68,10 +64,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.93%",
-    "time": 240,
-    "timeDay": 154,
-    "timeWeek": 244,
-    "timeMonth": 216,
+    "time": 239,
+    "timeDay": 96,
+    "timeWeek": 223,
+    "timeMonth": 219,
     "timeYear": 253,
     "dailyMinutesDown": {
       "2026-02-07": 38,
@@ -89,15 +85,15 @@
     "icon": "https://cdnjs.com/favicon.png",
     "slug": "cdnjs-cdn",
     "status": "up",
-    "uptime": "96.28%",
+    "uptime": "96.29%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "95.15%",
     "time": 76,
-    "timeDay": 120,
-    "timeWeek": 99,
-    "timeMonth": 88,
+    "timeDay": 111,
+    "timeWeek": 101,
+    "timeMonth": 90,
     "timeYear": 73,
     "dailyMinutesDown": {
       "2026-07-28": 217,
@@ -166,8 +162,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 128,
-    "timeDay": 33,
-    "timeWeek": 39,
+    "timeDay": 30,
+    "timeWeek": 36,
     "timeMonth": 26,
     "timeYear": 103,
     "dailyMinutesDown": {}
@@ -184,8 +180,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 128,
-    "timeDay": 32,
-    "timeWeek": 38,
+    "timeDay": 31,
+    "timeWeek": 35,
     "timeMonth": 26,
     "timeYear": 103,
     "dailyMinutesDown": {}
